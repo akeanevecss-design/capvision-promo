@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cap Vision - Promo Code</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.box{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+    width:350px;
+    text-align:center;
+}
+
+h2{
+    margin-bottom:10px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    margin-top:15px;
+    font-size:16px;
+    text-transform:uppercase;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    background:#ffffff;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ddd;
+}
+
+#msg{
+    margin-top:15px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h2>🎁 Cap Vision</h2>
+
+<p>Enter your Promo Code</p>
+
+<input type="text" id="promo" placeholder="VISION10">
+
+<button onclick="checkCode()">Claim Discount</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+
+function checkCode(){
+
+let code=document.getElementById("promo").value.toUpperCase().trim();
+
+if(code==="VISION10"){
+
+document.getElementById("msg").innerHTML="✅ Promo Code Accepted!";
+
+setTimeout(function(){
+
+window.location.href="https://wa.me/212600000000?text=Hello%20Cap%20Vision!%20I%20used%20promo%20code%20VISION10%20and%20I'd%20like%20to%20place%20my%20order.";
+
+},1000);
+
+}else{
+
+document.getElementById("msg").innerHTML="❌ Invalid Promo Code";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
